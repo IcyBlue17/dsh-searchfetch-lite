@@ -1,0 +1,4 @@
+- insert:
+    - id: searchfetch-lite
+      name: 'dsh-searchfetch-lite'
+      config: {}

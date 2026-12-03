@@ -1,0 +1,25 @@
+{
+  "name": "dsh-searchfetch-lite",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "description": "Web search and fetch backends: TinyFish, Tavily, Firecrawl, Cloudflare Browser Run.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IcyBlue17/dsh-searchfetch-lite.git"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0",
+    "node": ">=24"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
